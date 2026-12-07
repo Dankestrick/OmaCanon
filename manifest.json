@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.dankestrick.omacanon",
   "name": "OmaCanon",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Dankestrick",
   "license": "MIT",
   "description": "Plug in a Canon camera by USB and its new photos come over to Pictures/Canon, sorted by day. Go through them on big previews, trash the bad ones, and keep the rest in the folder or add them to OmaRAW with tags and an album.",

@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Layouts
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // Step 1: the camera. One big message for where things stand, and at most
@@ -9,9 +10,9 @@ Item {
   id: root
 
   property var svc: null
-  property color foreground: Color.foreground
-  property color accent: Color.accent
-  property color muted: Color.muted
+  property color foreground: Commons.Color.foreground
+  property color accent: Commons.Color.accent
+  property color muted: Commons.Color.muted
   property string fontFamily: Style.font.family
   property var textOn: function(c) { return root.foreground }
 
@@ -100,7 +101,7 @@ Item {
       horizontalAlignment: Text.AlignHCenter
       visible: text !== ""
       text: root.detail
-      color: root.state === "error" ? Color.urgent : root.foreground
+      color: root.state === "error" ? Commons.Color.urgent : root.foreground
       font.family: root.fontFamily
       font.pixelSize: Style.font.display
       wrapMode: Text.Wrap

@@ -3,6 +3,7 @@ import QtQuick.Layouts
 import Quickshell
 import Quickshell.Hyprland
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // The OmaCanon window: a normal app window, floated and centered by Hyprland
@@ -21,10 +22,10 @@ Item {
   readonly property var svc: (shell && shell.serviceFor)
     ? shell.serviceFor((manifest && manifest.id) || "io.github.dankestrick.omacanon") : null
 
-  property color background: Color.menu.background
-  property color foreground: Color.menu.text
-  property color accent: Color.accent
-  property color muted: Color.muted
+  property color background: Commons.Color.menu.background
+  property color foreground: Commons.Color.menu.text
+  property color accent: Commons.Color.accent
+  property color muted: Commons.Color.muted
   property string fontFamily: Style.font.family
   readonly property int pad: Style.spacing.panelPadding
 
@@ -228,7 +229,7 @@ Item {
             Layout.fillWidth: true
             text: root.svc ? root.svc.notice : ""
             visible: text !== ""
-            color: root.svc && root.svc.noticeIsError ? Color.urgent : root.foreground
+            color: root.svc && root.svc.noticeIsError ? Commons.Color.urgent : root.foreground
             font.family: root.fontFamily
             font.pixelSize: Style.font.title
             wrapMode: Text.Wrap

@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Layouts
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // Step 3: what to do with the picked photos. They are already saved in
@@ -11,10 +12,10 @@ Item {
 
   property var svc: null
   property bool active: false
-  property color foreground: Color.foreground
-  property color background: Color.background
-  property color accent: Color.accent
-  property color muted: Color.muted
+  property color foreground: Commons.Color.foreground
+  property color background: Commons.Color.background
+  property color accent: Commons.Color.accent
+  property color muted: Commons.Color.muted
   property string fontFamily: Style.font.family
   property var textOn: function(c) { return root.foreground }
 
